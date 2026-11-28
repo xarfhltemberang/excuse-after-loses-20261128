@@ -6,7 +6,7 @@ Writes the single-line excuse to /output/entry.txt
 
 import os
 
-ENTRY = "I lost because I spent the whole bounty writing the perfect excuse for losing. You're reading it now \u2014 please clap."
+ENTRY = "In my defence, I spent the whole bounty writing the perfect excuse for losing instead of entering it. You're reading it now \u2014 please clap."
 
 
 def main() -> None:
